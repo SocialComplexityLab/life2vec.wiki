@@ -22,19 +22,19 @@ So far so good.
 * There is one final wrinkle. Accuracy is defined as (correct guesses)/(total guesses). Because our cohort is very young, almost everyone survives (more than 95%). 
     * This means that if we created an algorithm that always predicted “survive”, it would get a very high accuracy (over 95%). 
     * To address the issue, we balance the dataset, equivalent of 50000 with survive outcome and 50000 with death outcome. 
-    * (In this balanced dataset a random guess would get 50% accuracy.)
+    * (In this **balanced dataset** a random guess would get 50% accuracy.)
     * When we run our algorithm on that balanced dataset, we get 78.8% accuracy.
 
 Some important consequences.
 
-* We don’t make predictions for everyone, only the test data.
-* We’re not predicting how long people will live. Rather we test mortality over the next 4 years for a young cohort of individuals.
+* We don’t make predictions for everyone in Denmark, only the test data.
+* We’re not predicting how long people will live. Rather we test mortality over the next 4 years for a young cohort of individuals. A key theme of the paper is about the factors that contribute to such early mortality. 
 
 
 # Access to the algorithm 
 **Q**: Can you download the software and try this out?
 
-**A**: No! The dataset and model contain sensitive data and both are safely stored at *Statistics Denmark*. 
+**A**: No! The dataset and model contain sensitive data and both are safely stored at *Statistics Denmark*. They cannot be accessed via the internet.
 
 Some follow-ups:
 * We have heard that there are websites that claim to implement `life2vec`. Those are fraudulent, so be careful.
