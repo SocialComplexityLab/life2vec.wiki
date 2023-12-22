@@ -19,7 +19,11 @@ First, let's explain what the number 78.8% accuracy (that has been widely report
 
 So far so good.
 
-* There is one final wrinkle. Accuracy is defined as (correct guesses)/(total guesses). Because our cohort is very young, almost everyone survives (more than 95%). 
+* There is one final wrinkle. Accuracy is defined as 
+$$
+(correct guesses)/(total guesses). 
+$$
+Because our cohort is very young, almost everyone survives (more than 95%). 
     * This means that if we created an algorithm that always predicted “survive”, it would get a very high accuracy (over 95%). 
     * To address the issue, we balance the dataset, equivalent of 50000 with survive outcome and 50000 with death outcome. 
     * (In this **balanced dataset** a random guess would get 50% accuracy.)
