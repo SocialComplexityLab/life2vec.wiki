@@ -21,7 +21,7 @@ So far so good.
 
 * There is one final wrinkle. Accuracy is defined as 
 $$
-(correct guesses)/(total guesses). 
+\frac{\textrm{# correct guesses}}{\textrm{total guesses}}. 
 $$
 Because our cohort is very young, almost everyone survives (more than 95%). 
     * This means that if we created an algorithm that always predicted “survive”, it would get a very high accuracy (over 95%). 
