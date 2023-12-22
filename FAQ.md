@@ -40,3 +40,25 @@ Some follow-ups:
 * We have heard that there are websites that claim to implement `life2vec`. Those are fraudulent, so be careful.
 * We are working on ways to share the model with the wider research communities, but as LLMs are known to potentially leak data, we have to do further research before we can do this.
 * We have not yet studied how our results generalize to other countries/contexts, but are actively investigating this topic.
+
+# The point of the study
+
+**Q**: But if you're not obsessed with predicting death, what's the study about as you see it?
+
+**A**: Transformer models (the technology we use) have been developed to find patterns in language. By structuring lives in sequences, we can identify very complicated patterns in life-events.
+ 
+(Just as in language, where the ordering of words is very important, so is the ordering of events in human lives. In a US context, for example, it matters if you get a job with health care and then get sick, rather than first getting sick without having the healthcare.)
+ 
+Those patterns and relationships between life-events are encoded in mathematical spaces (called them embedding spaces). We learn the structure of those spaces by processing life-sequences for many millions of individuals. Based on these spaces, we can then make accurate prediction of many kinds of life events.
+
+For that reason, we are not focused on the individual predictions :) 
+
+We know it may sound strange, but we chose the topic of predicting death, because it is a problem so many people have worked on. (For example, due to insurance companies, and so on). That means that we know more about what to expect … and that if we are very good at it, it is in competition with many other algorithms.
+ 
+The arguments in the paper come in the following order
+ 
+* First we show that the algorithm is very good at making diverse predictions (death, personality).
+* Since it is very good, we know that it is capturing interesting patterns in the data.
+* That means it makes sense to study the embedding spaces that capture those patterns in the data.
+ 
+It is this last part that we are really excited about. Working to understand what new things we can learn about human beings, human behavior, and societies based on the structure of the embedding spaces.
