@@ -7,7 +7,7 @@ This paper has gone viral and much of the coverage is not so accurate. In this F
 
 **A**: No! We are aware of a `life2vec` twitter account, and there is also a fraudulent website, but ***we are not affiliated with these two or any other entities that claim to use our technology***.
 
-The published paper is here: https://www.nature.com/articles/s43588-023-00573-5. And you can access the paper itself here rdcu.be/dtUMQ.
+The published paper is here: https://www.nature.com/articles/s43588-023-00573-5. And for a limited time, you can access the paper without a paywall through this link https://rdcu.be/dtUMQ.
 
 # Predicting death
 
