@@ -37,7 +37,7 @@ Some important consequences.
 **A**: No! The dataset and model contain sensitive data and both are safely stored at *Statistics Denmark*. They cannot be accessed via the internet.
 
 Some follow-ups:
-* We have heard that there are websites that claim to implement `life2vec`. Those are fraudulent, so be careful.
+* There are websites that claim to implement `life2vec` (e.g. https://deathcalculator.ai/). Those are fraudulent and have nothing to do with us and our work, so be careful.
 * We are working on ways to share the model with the wider research communities, but as LLMs are known to potentially leak data, we have to do further research before we can do this.
 * We have not yet studied how our results generalize to other countries/contexts, but are actively investigating this topic.
 
