@@ -1,6 +1,14 @@
 This paper has gone viral and much of the coverage is not so accurate. In this FAQ, we try to explain what the paper actually says.
 
 
+# `life2vec` websites and social media accounts
+
+**Q**: Do you have a `life2vec` website, or social media account?
+
+**A**: No! We are aware of a `life2vec` twitter account, and there is also a fraudulent website, but ***we are not affiliated with any other entities that claim to use our technology***.
+
+The published paper is here: https://www.nature.com/articles/s43588-023-00573-5. And you can access the paper itself here rdcu.be/dtUMQ.
+
 # Predicting death
 
 **Q**: Is your algorithm really able to predict people's day of death, age when you die, or anything like that?
