@@ -1,7 +1,4 @@
-This paper has gone viral and much of the coverage is not so accurate. In this FAQ, we try to explain what the paper actually says.
-
-
-# `life2vec` websites and social media accounts
+This paper has gone viral and much of the coverage is not accurate. In this FAQ, we try to explain what the paper actually says.
 
 **Q**: Do you have a `life2vec` website, or social media account?
 
