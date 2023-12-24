@@ -1,8 +1,6 @@
-This paper has gone viral and much of the coverage is not accurate. In this FAQ, we try to explain what the paper actually says.
+This paper has gone viral and much of the coverage is not accurate. In this FAQ, we try to explain what the paper actually says. 
 
-**Q**: Do you have a `life2vec` website, or social media account?
-
-**A**: No! We are aware of a life2vec social media accounts, and there is at least one fraudulent website. **We are not affiliated with these or any other entities that claim to use our technology**.
+But first a warning: We are aware of life2vec social media accounts, and there is at least one fraudulent website. **We are not affiliated with these or any other entities that claim to use our technology**.
 
 The published paper can be found here: https://www.nature.com/articles/s43588-023-00573-5. And for a limited time, you can access the paper without a paywall through this link https://rdcu.be/dtUMQ.
 
